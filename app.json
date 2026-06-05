@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "NumBlast",
+    "slug": "numblast",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0c0c14"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.yourname.numblast",
+      "buildNumber": "1"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0c0c14"
+      },
+      "package": "com.yourname.numblast",
+      "versionCode": 1,
+      "permissions": []
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro",
+      "output": "static",
+      "backgroundColor": "#0c0c14",
+      "themeColor": "#534AB7",
+      "name": "NumBlast",
+      "shortName": "NumBlast",
+      "description": "Merge numbers, build your city, climb the ranks."
+    }
+  }
+}

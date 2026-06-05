@@ -1,0 +1,14 @@
+{
+  "buildCommand": "npx expo export --platform web",
+  "outputDirectory": "dist",
+  "framework": null,
+  "rewrites": [{ "source": "/(.*)", "destination": "/" }],
+  "build": {
+    "env": {
+      "NODE_VERSION": "20",
+      "CI": "false",
+      "NODE_OPTIONS": "--max-old-space-size=4096",
+      "EXPO_NO_TYPESCRIPT_SETUP": "1"
+    }
+  }
+}
